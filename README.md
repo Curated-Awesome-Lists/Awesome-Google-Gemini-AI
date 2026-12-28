@@ -41,6 +41,7 @@ Note: as Google Gemini AI is still in its early stages, the awesome list will be
 - [Google Gemini UI](https://github.com/fjosue4/google-gemini-ui): Basic UI to chat with Google Gemini AI.
 - [IntelliChat](https://github.com/intelligentnode/IntelliChat): Modern AI chatbot supporting multiple language models, including Google Gemini and ChatGPT.
 - [Hermex](https://github.com/pseudo-usama/hermex): Python library for automating ChatGPT and Gemini via browser automation without API keys or billing. ⭐️
+- [swarm-it](https://github.com/B1lli/swarm-it): MIT-licensed, zero-dependency Python 3.9+ stdlib CLI and Agent Skill for scheduling parallel tasks across Gemini CLI, Codex CLI, and Claude Code with write-scope conflict checks, host resource guardrails, and 50m prompt-cache pacing.
 
 ## Articles & Blogs
 
